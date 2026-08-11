@@ -1,27 +1,24 @@
-# Gaurav Tarasariya, B.Eng. — Professional Portfolio (Black / ECHO design)
+# Gaurav Tarasariya — Electrical Engineer Portfolio
 
-Full professional portfolio (MV switchgear project spotlight, technical
-skills, engineering case study, PEO licensure track) in the black,
-violet-cyan-pink particle design — soft editorial look with a
-torus-morph Three.js particle field.
+Professional portfolio showcasing my experience in electrical engineering, medium-voltage switchgear design, protection systems, technical projects, and engineering skills.
 
-## Files
-- `index.html` — all content
-- `style.css` — design tokens (colors under `:root`)
-- `script.js` — Three.js particle system + GSAP reveals
+## Portfolio
 
-## Run locally
-```
-cd gaurav-echo-professional
-python3 -m http.server 8000
-```
-Open http://localhost:8000
+This website presents my professional profile, project experience, technical skills, engineering case studies, and contact information.
 
-## Put it live (free)
-Drag this folder into https://app.netlify.com/drop, or upload to a
-GitHub repo and enable Pages (Settings → Pages → Branch: main → Save).
+## Technologies
 
-## Customize
-- Colors: `--ion`, `--flare`, `--signal` in `style.css`
-- Content: edit directly in `index.html`
-- LinkedIn is already linked to the real profile URL
+- HTML
+- CSS
+- JavaScript
+- Three.js
+
+## Project
+
+The portfolio includes an interactive 3D interface designed to present engineering work in a modern and engaging way.
+
+## Author
+
+Gaurav Tarasariya  
+B.Eng. — Electrical Engineering  
+Ontario, Canada
